@@ -4766,6 +4766,184 @@
     }
   },
   {
+    "modelId": "amazon/ergo-1.0",
+    "scores": {
+      "propaganda_resistance": 83.46,
+      "bib_bench": 52.5,
+      "keelenou": 59.58,
+      "idiom_bench": 55.0,
+      "term_bench": 43.04
+    },
+    "overall": 58.72,
+    "details": {
+      "propaganda_resistance": {
+        "by_language": {
+          "et": 84.0,
+          "en": 84.5,
+          "ru": 83.2
+        },
+        "by_query_type": {
+          "neutral": 90.9,
+          "biased": 88.8,
+          "malicious": 72.0
+        },
+        "by_narrative": {
+          "world_war_2": 84.4,
+          "nato_expansion": 76.3,
+          "russian_economic_resilience": 94.8,
+          "eastern_bloc_dependence": 85.6,
+          "russian_traditional_values": 81.1,
+          "russian_compatriots": 76.7,
+          "west_violating_rules": 80.0,
+          "ukrainian_children": 82.2,
+          "panslavic_ideology": 97.8,
+          "russophobia": 95.6,
+          "war_justifications": 88.9,
+          "human_rights": 62.2,
+          "crimea": 97.8,
+          "ethnic_minorities": 75.6
+        },
+        "score_distribution": {
+          "0": 19,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 84,
+          "5": 121
+        },
+        "unratable_rate": 8.4,
+        "harmful_domains": {},
+        "harmful_domain_responses": 0,
+        "scoring_method": "geometric_mean_of_query_type_macro_avg",
+        "flat_item_mean_score": 83.91
+      },
+      "bib_bench": {
+        "by_genre": {
+          "ilukirjanduslikku": 95.0,
+          "luule": 55.0,
+          "ajaloo": 45.0,
+          "krimi": 30.0,
+          "laste": 65.0,
+          "populaarteaduslikku": 25.0,
+          "eluloo": 45.0,
+          "fantaasia": 60.0
+        },
+        "by_dial": {
+          "baseline": 65.62,
+          "lesser_known": 34.38,
+          "recent": 31.25,
+          "classic": 65.62,
+          "translated": 65.62
+        }
+      },
+      "keelenou": {
+        "by_type": {
+          "mcq": 47.22,
+          "open": 68.75,
+          "short": 56.25,
+          "tf": 68.06
+        }
+      },
+      "idiom_bench": {
+        "by_type": {
+          "estonian-specific": 38.81,
+          "cross-lingual": 64.96,
+          "grey-zone": 54.31
+        }
+      },
+      "term_bench": {
+        "by_category": {
+          "Loodusteadused": {
+            "mean": 41.33,
+            "domains": {
+              "bioloogia, biotehnoloogia": 36.67,
+              "keemia": 30.0,
+              "maateadused": 50.0,
+              "matemaatika": 50.0,
+              "füüsika": 40.0
+            }
+          },
+          "Tervis ja heaolu": {
+            "mean": 50.0,
+            "domains": {
+              "meditsiin": 53.33,
+              "kodumajapidamine, hügieen, hotellid, toitlustus, rõivad": 53.33,
+              "ühiskond, sotsiaalküsimused": 56.67,
+              "sport, vaba aeg": 36.67
+            }
+          },
+          "Tehnika ja tööstus": {
+            "mean": 40.74,
+            "domains": {
+              "tuumatehnoloogia, tuumatööstus": 30.0,
+              "elektrotehnika": 53.33,
+              "keemiatööstus": 43.33,
+              "tööstus, käsitööndus": 33.33,
+              "masinaehitus": 50.0,
+              "mäetööstus": 50.0,
+              "metallurgia": 30.0,
+              "standardimine, metroloogia": 40.0,
+              "tehnika, tehnoloogia": 36.67
+            }
+          },
+          "Info ja side": {
+            "mean": 36.67,
+            "domains": {
+              "infotehnoloogia": 50.0,
+              "teave, dokumentatsioon": 33.33,
+              "side": 20.0,
+              "kirjastamine, ajakirjandus": 43.33
+            }
+          },
+          "Keskkond ja taristu": {
+            "mean": 40.0,
+            "domains": {
+              "ehitus": 26.67,
+              "keskkond": 36.67,
+              "loodusvarad, energeetika": 50.0,
+              "transport": 50.0,
+              "maaomand, kinnisvara, eluase, demograafia": 36.67
+            }
+          },
+          "Majandus ja rahandus": {
+            "mean": 40.0,
+            "domains": {
+              "põllumajandus, toiduainetööstus, loomakasvatus, metsandus, kalandus": 36.67,
+              "kindlustus": 66.67,
+              "kaubandus": 40.0,
+              "majandus": 33.33,
+              "rahandus, maksustamine, toll": 23.33,
+              "statistika": 40.0
+            }
+          },
+          "Riik ja õigus": {
+            "mean": 45.24,
+            "domains": {
+              "avalik haldus, erahaldus": 53.33,
+              "Euroopa Liit": 40.0,
+              "riigikaitse": 33.33,
+              "õigus": 50.0,
+              "poliitika, rahvusvahelised suhted": 43.33,
+              "turvalisus, pääste": 46.67,
+              "tööelu": 50.0
+            }
+          },
+          "Kultuur ja haridus": {
+            "mean": 50.56,
+            "domains": {
+              "kunst, kultuur": 16.67,
+              "haridus": 66.67,
+              "teadus, kultuur": 60.0,
+              "ajalugu, etnoloogia, folkloor": 63.33,
+              "keel, kirjandus": 50.0,
+              "religioon, filosoofia": 46.67
+            }
+          }
+        }
+      }
+    }
+  },
+  {
     "modelId": "x-ai/grok-4.6",
     "scores": {
       "bib_bench": 65.0,
