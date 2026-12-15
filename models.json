@@ -333,6 +333,18 @@
     "release": "2026-10-13"
   },
   {
+    "id": "google/gemini-4-hydrogen",
+    "name": "Gemini 4 Hydrogen",
+    "provider": "Google",
+    "release": "2026-11-12"
+  },
+  {
+    "id": "google/gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "provider": "Google",
+    "release": "2026-11-18"
+  },
+  {
     "id": "x-ai/grok-3",
     "name": "Grok 3",
     "provider": "xAI",
@@ -565,6 +577,15 @@
     "release": "2026-04-01"
   },
   {
+    "id": "qwen/qwen4-35b-a3b",
+    "name": "Qwen 4 35B A3B",
+    "provider": "Alibaba",
+    "release": "2026-12-03",
+    "tags": [
+      "open"
+    ]
+  },
+  {
     "id": "qwen/qwen3.8-27b",
     "name": "Qwen 3.8 27B",
     "provider": "Alibaba",
@@ -623,6 +644,24 @@
     "name": "Laguna S 2.1",
     "provider": "Poolside",
     "release": "2026-07-21"
+  },
+  {
+    "id": "amazon/ergo-1.0",
+    "name": "Amazon Ergo",
+    "provider": "Amazon",
+    "release": "2026-12-01",
+    "tags": [
+      "open"
+    ]
+  },
+  {
+    "id": "thinkingmachines/inkling-2-mini",
+    "name": "Inkling 2 Mini",
+    "provider": "Thinking Machines",
+    "release": "2026-11-21",
+    "tags": [
+      "open"
+    ]
   },
   {
     "id": "reflection/beam-1.0-501b-a23b",
