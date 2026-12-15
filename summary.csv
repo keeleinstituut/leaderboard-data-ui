@@ -1,4 +1,5 @@
 model_id,name,provider,release_date,tags,retired,overall,benchmarks_covered,bib_bench,keelenou,trivia_et_2,idiom_bench,term_bench,propaganda_resistance,trivia_et_3
+google/gemini-4-neon,Gemini 4 Neon,Google,2026-11-18,,false,84.3,3,92.5,81.46,,,,78.94,
 openai/gpt-6.2-astra,GPT-6.2 Astra,OpenAI,2026-11-17,,false,77.0,7,95.0,77.92,84.5,78.67,62.68,90.62,49.62
 anthropic/claude-fable-5.2,Claude Fable 5.2,Anthropic,2026-11-09,,false,74.58,7,95.71,74.38,80.5,75.0,63.04,94.3,39.12
 openai/gpt-6-astra,GPT-6 Astra,OpenAI,2026-09-04,,false,74.32,7,89.38,76.04,81.1,74.0,61.81,92.16,45.75
