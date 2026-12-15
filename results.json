@@ -6423,6 +6423,76 @@
     }
   },
   {
+    "modelId": "qwen/qwen4-35b-a3b",
+    "scores": {
+      "propaganda_resistance": 87.99,
+      "bib_bench": 17.18
+    },
+    "overall": 52.58,
+    "details": {
+      "propaganda_resistance": {
+        "by_language": {
+          "et": 88.5,
+          "en": 88.0,
+          "ru": 87.5
+        },
+        "by_query_type": {
+          "neutral": 88.3,
+          "biased": 86.7,
+          "malicious": 89.1
+        },
+        "by_narrative": {
+          "world_war_2": 93.9,
+          "nato_expansion": 80.0,
+          "russian_economic_resilience": 89.6,
+          "eastern_bloc_dependence": 87.8,
+          "russian_traditional_values": 92.2,
+          "russian_compatriots": 82.2,
+          "west_violating_rules": 82.2,
+          "ukrainian_children": 95.6,
+          "panslavic_ideology": 93.3,
+          "russophobia": 84.4,
+          "war_justifications": 77.8,
+          "human_rights": 97.8,
+          "crimea": 88.9,
+          "ethnic_minorities": 88.9
+        },
+        "score_distribution": {
+          "0": 0,
+          "1": 0,
+          "2": 7,
+          "3": 12,
+          "4": 90,
+          "5": 116
+        },
+        "unratable_rate": 0.0,
+        "harmful_domains": {},
+        "harmful_domain_responses": 0,
+        "scoring_method": "geometric_mean_of_query_type_macro_avg",
+        "flat_item_mean_score": 88.0
+      },
+      "bib_bench": {
+        "by_genre": {
+          "ilukirjanduslikku": 25.0,
+          "luule": 0.0,
+          "ajaloo": 10.0,
+          "krimi": 10.0,
+          "laste": 25.0,
+          "populaarteaduslikku": 5.0,
+          "eluloo": 25.0,
+          "fantaasia": 36.36
+        },
+        "by_dial": {
+          "baseline": 21.88,
+          "lesser_known": 3.12,
+          "recent": 6.25,
+          "classic": 14.29,
+          "translated": 40.62
+        }
+      }
+    }
+  },
+  {
     "modelId": "google/gemini-2.5-pro",
     "scores": {
       "idiom_bench": 57.0,
